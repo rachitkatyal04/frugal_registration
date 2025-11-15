@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Intelligent Registration System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  </head>
+  <body>
+    <div class="container card">
+      <h2>Registration Form</h2>
+
+      <div id="top-error" class="error-msg hidden"></div>
+
+      <form id="regForm">
+        <div class="field">
+          <label>First Name *</label>
+          <input type="text" id="firstName" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label>Last Name *</label>
+          <input type="text" id="lastName" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label>Email *</label>
+          <input type="email" id="email" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label>Phone Number *</label>
+          <input type="text" id="phone" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label>Age</label>
+          <input type="number" id="age" />
+        </div>
+
+        <div class="field">
+          <label>Gender *</label>
+          <div class="gender-box">
+            <label
+              ><input type="radio" name="gender" value="male" required />
+              Male</label
+            >
+            <label
+              ><input type="radio" name="gender" value="female" /> Female</label
+            >
+            <label
+              ><input type="radio" name="gender" value="other" /> Other</label
+            >
+          </div>
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label>Address</label>
+          <textarea id="address"></textarea>
+        </div>
+
+        <div class="field">
+          <label>Country *</label>
+          <select id="country">
+            <option value="">Select Country</option>
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+          </select>
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label>State *</label>
+          <select id="state">
+            <option value="">Select State</option>
+          </select>
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label>City *</label>
+          <select id="city">
+            <option value="">Select City</option>
+          </select>
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label>Password *</label>
+          <input type="password" id="password" required />
+          <div id="strength"></div>
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label>Confirm Password *</label>
+          <input type="password" id="confirmPassword" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="field checkbox-area">
+          <label
+            ><input type="checkbox" id="tnc" /> I accept Terms & Conditions
+            *</label
+          >
+          <small class="error"></small>
+        </div>
+
+        <button id="submitBtn" class="btn" disabled>Submit</button>
+
+        <div id="successMsg" class="success hidden">
+          Registration Successful! Your profile has been submitted successfully.
+        </div>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
